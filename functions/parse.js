@@ -1,5 +1,5 @@
 const { MAX_LENGTH } = require('../internal/constants')
-const { re, t } = require('../internal/re')
+const { safeRe: re, t } = require('../internal/re')
 const SemVer = require('../classes/semver')
 
 const parseOptions = require('../internal/parse-options')
